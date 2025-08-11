@@ -1,0 +1,159 @@
+body {
+    background-image: url(images/Irish\ Field.jpg);
+}
+
+header{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 50px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.5rem;
+        color: yellow;
+        padding-top: .10rem;
+        padding-bottom: .10rem;
+        background-color: rgb(4, 107, 4);
+}
+
+h2 {
+    color: rgb(3, 59, 4);
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+h3 {
+    color: gold;
+    margin-top: 7rem;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.winning-number-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+
+.your-number-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    padding: 10px;
+}
+
+.your-number-item {
+    padding: 20px;
+}
+
+.winButton {
+    width: 160px;
+    height: 140px;
+    background-image: url(images/Irish\ Hat\ Crop.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-color: gold;
+    text-align: center;
+    cursor: grab;
+}
+
+.yourButton {
+    width: 135px;
+    height: 135px;
+    background-image: url(images/coin.png);
+    background-size: 100%;
+    border-radius: 100px;
+    background-color: gold;
+    border: none;
+    text-align: center;
+    cursor: grab;
+}
+
+.winSpan {
+    font-size: 3rem;
+    color: rgb(247, 247, 9);
+    font-weight: bold;
+}
+
+span {
+    font-size: 1.5rem;
+    color: red;
+    font-weight: bold;
+}
+
+#wins {
+    width: 130px;
+    height: 250px;
+    background-image: url(images/leprechaun.png);
+    background-size: 100%;
+    background-color: gold;
+    background-repeat: no-repeat;
+    cursor: grab;
+}
+
+#wins-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+
+#reset {
+    width: 150px;
+    height: 70px;
+    background-color: gold;
+    margin-top: 5rem;
+    font-weight: bold;
+    font-size: 2rem;
+    cursor: grab;
+}
+
+.bonus {
+    background-image: url(images/Shamrock.png);
+    width: 150px;
+    height: 120px;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-color: yellow;
+    cursor: grab;
+}
+
+.prize {
+    font-size: 1.75rem;
+    font-weight: bold;
+}
+
+.bonusWins {
+    font-weight: Bold;
+    color: rgb(29, 43, 27);
+}
+
+.your-number-item :hover {
+    background-color: green;
+}
+
+.win-number-item :hover {
+    background-color: greenyellow;
+}
+
+#wins:hover {
+    background-color: greenyellow;
+}
+
+#reset:hover {
+    background-color: greenyellow;
+}
+
+.bonus:hover {
+    background-color: rgb(177, 244, 43);
+}
+
+
+
+
+
+
+
+
+

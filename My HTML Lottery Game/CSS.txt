@@ -1,0 +1,7 @@
+		$("#bonusSpan").text("Winner! " + money.format(bonusWin));
+                $("#bonusButton").css("background-color", "yellow");
+                }
+            else if (prize == false) {
+                $("#bonusSpan").text("Sorry");
+                $("#bonusSpan").css("color", "red");
+                $("#bonusButton").css("background-color", "yellow");
